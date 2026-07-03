@@ -1,100 +1,109 @@
 import React from "react";
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import { Sparkles, Target, Award, ArrowRight, FileText } from "lucide-react";
+
+const featureColors = {
+  blue: "bg-blue-500/10 text-blue-400",
+  purple: "bg-purple-500/10 text-purple-400",
+  indigo: "bg-indigo-500/10 text-indigo-400",
+};
+
+const FeatureCard = ({ icon: Icon, title, description, colorKey }) => (
+  <div className="p-8 rounded-2xl bg-gray-900/50 border border-gray-800 hover:border-gray-700 transition-all hover:-translate-y-1">
+    <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-6 ${featureColors[colorKey]}`}>
+      <Icon className="w-6 h-6" />
+    </div>
+    <h3 className="text-xl font-semibold text-white mb-3">{title}</h3>
+    <p className="text-gray-400 leading-relaxed">{description}</p>
+  </div>
+);
 
 const Landing = () => {
   return (
-    <div className="min-h-screen bg-gray-950 text-white flex flex-col font-sans overflow-hidden">
+    <div className="min-h-screen bg-[#0a0a0a] text-white flex flex-col font-sans">
       <Navbar />
 
-      {/* Hero Section */}
-      <main className="flex-grow pt-24 relative">
-        {/* Background Decorative Elements */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[600px] opacity-20 pointer-events-none">
-          <div className="absolute top-20 left-1/4 w-96 h-96 bg-purple-600 rounded-full mix-blend-screen filter blur-[128px] animate-float-slow"></div>
-          <div className="absolute top-40 right-1/4 w-96 h-96 bg-indigo-600 rounded-full mix-blend-screen filter blur-[128px] animate-float-slower delay-200"></div>
-        </div>
-
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32 relative z-10">
-          <div className="text-center animate-fade-up">
-            <div className="inline-flex items-center px-3 py-1 rounded-full border border-purple-500/30 bg-purple-500/10 text-purple-300 text-sm font-medium mb-8">
-              <span className="flex w-2 h-2 rounded-full bg-purple-500 mr-2"></span>
-              AI-Powered Resume Coach
+      <main className="flex-grow flex flex-col">
+        {/* Hero Section */}
+        <section className="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 flex-grow flex items-center justify-center overflow-hidden">
+          {/* Subtle background glow */}
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-blue-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+          
+          <div className="max-w-4xl mx-auto text-center relative z-10">
+            <div className="inline-flex items-center px-4 py-2 rounded-full border border-blue-500/20 bg-blue-500/10 text-blue-300 text-sm font-medium mb-8">
+              <Sparkles className="w-4 h-4 mr-2" />
+              Easy and fast resume builder
             </div>
             
-            <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight mb-8">
-              Land Your Dream Job with <br className="hidden md:block" />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-indigo-500">
-                AI-Driven Insights
-              </span>
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-8">
+              Create a resume that gets you <span className="text-blue-400">hired</span>
             </h1>
             
-            <p className="mt-4 text-xl text-gray-400 max-w-2xl mx-auto mb-10">
-              Transform your resume into a powerful professional story. Our AI analyzes, optimizes, and coaches you to stand out to top employers.
+            <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10">
+              Build a professional resume in minutes. Our smart tools help you write better content, match job descriptions, and prepare for interviews.
             </p>
             
-            <div className="flex flex-col sm:flex-row justify-center gap-4 animate-fade-up delay-200">
+            <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Link
                 to="/register"
-                className="px-8 py-4 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-semibold text-lg hover:from-purple-500 hover:to-indigo-500 focus:ring-4 focus:ring-purple-500/30 transition-all hover:-translate-y-1 shadow-lg shadow-purple-500/25"
+                className="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-blue-600 text-white font-medium text-lg hover:bg-blue-700 transition-colors"
               >
-                Start Building Free
+                Start for free
+                <ArrowRight className="w-5 h-5 ml-2" />
               </Link>
               <Link
                 to="/login"
-                className="px-8 py-4 rounded-xl bg-gray-900 border border-gray-700 text-white font-semibold text-lg hover:bg-gray-800 transition-all"
+                className="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-gray-800 text-white font-medium text-lg hover:bg-gray-700 transition-colors"
               >
-                Sign In
+                Sign in
               </Link>
             </div>
           </div>
-        </div>
+        </section>
 
         {/* Features Section */}
-        <div className="bg-black/40 border-t border-gray-900 mt-10">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
-            <div className="text-center mb-16 animate-fade-up">
-              <h2 className="text-3xl font-bold text-white mb-4">Why Choose ResumeAI?</h2>
-              <p className="text-gray-400">Everything you need to craft the perfect application.</p>
+        <section className="py-24 px-4 sm:px-6 lg:px-8 bg-black">
+          <div className="max-w-7xl mx-auto">
+            <div className="text-center mb-16">
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Everything you need to succeed</h2>
+              <p className="text-gray-400 text-lg">Simple tools to make your job search easier.</p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {/* Feature 1 */}
-              <div className="p-8 rounded-2xl bg-gray-900/50 border border-gray-800 hover:border-purple-500/50 transition-colors animate-fade-up delay-100 group">
-                <div className="w-12 h-12 rounded-lg bg-purple-500/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                  <svg className="w-6 h-6 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
-                  </svg>
-                </div>
-                <h3 className="text-xl font-semibold text-white mb-3">Instant Optimization</h3>
-                <p className="text-gray-400">Get real-time feedback and suggestions to improve your resume's impact and ATS score.</p>
-              </div>
-
-              {/* Feature 2 */}
-              <div className="p-8 rounded-2xl bg-gray-900/50 border border-gray-800 hover:border-indigo-500/50 transition-colors animate-fade-up delay-200 group">
-                <div className="w-12 h-12 rounded-lg bg-indigo-500/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                  <svg className="w-6 h-6 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                  </svg>
-                </div>
-                <h3 className="text-xl font-semibold text-white mb-3">Smart Tailoring</h3>
-                <p className="text-gray-400">Automatically adjust your resume to match specific job descriptions seamlessly.</p>
-              </div>
-
-              {/* Feature 3 */}
-              <div className="p-8 rounded-2xl bg-gray-900/50 border border-gray-800 hover:border-purple-500/50 transition-colors animate-fade-up delay-300 group">
-                <div className="w-12 h-12 rounded-lg bg-purple-500/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                  <svg className="w-6 h-6 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
-                  </svg>
-                </div>
-                <h3 className="text-xl font-semibold text-white mb-3">Interview Coach</h3>
-                <p className="text-gray-400">Practice with our AI coach to prepare for questions based on your experience.</p>
-              </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <FeatureCard 
+                icon={FileText}
+                title="Smart Resume Fixes"
+                description="Get instant tips to improve your resume. We help you use the right words to catch an employer's eye."
+                colorKey="blue"
+              />
+              <FeatureCard 
+                icon={Target}
+                title="Match Any Job"
+                description="Upload a job description and we will help you match your resume to show you are the perfect fit."
+                colorKey="purple"
+              />
+              <FeatureCard 
+                icon={Award}
+                title="Practice Interviews"
+                description="Practice answering questions tailored to your resume so you feel confident and ready on the big day."
+                colorKey="indigo"
+              />
             </div>
           </div>
-        </div>
+        </section>
+        
+        {/* Simple Call to Action */}
+        <section className="py-20 px-4 text-center">
+            <h2 className="text-3xl font-bold text-white mb-6">Ready to get started?</h2>
+            <Link
+                to="/register"
+                className="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-white text-black font-semibold text-lg hover:bg-gray-200 transition-colors"
+            >
+                Create your resume
+            </Link>
+        </section>
       </main>
 
       <Footer />

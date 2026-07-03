@@ -131,6 +131,17 @@
   }
 }
 
+@keyframes gradientX {
+  0%, 100% {
+    background-size: 200% 200%;
+    background-position: left center;
+  }
+  50% {
+    background-size: 200% 200%;
+    background-position: right center;
+  }
+}
+
 .animate-float-slow {
   animation: floatSlow 20s ease-in-out infinite;
 }
@@ -141,5 +152,9 @@
 
 .animate-pan-grid {
   animation: panGrid 24s linear infinite;
+}
+
+.animate-gradient-x {
+  animation: gradientX 5s ease infinite;
 }
 
