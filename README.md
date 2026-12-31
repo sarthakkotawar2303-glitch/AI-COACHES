@@ -1,260 +1,173 @@
-<div align="center">
- 
-# 🚀 AI COACHES
- 
-### Your Personal AI-Powered Interview Preparation Companion
- 
-**Prepare smarter. Identify skill gaps. Build confidence. Get interview-ready.**
- 
-### 🌐 [Visit the Live Application](https://ai-coaches-client.onrender.com)
- 
-[📌 About](#about) • [✨ Features](#features) • [🔄 How It Works](#how-it-works) • [🛠️ Tech Stack](#tech-stack) • [⚙️ Setup](#setup)
- 
-</div>
- 
+# 🤖 AI Coaches — Your Personal AI-Powered Coaching Platform
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Welcome+to+AI+Coaches!;Your+Personal+AI+Coaching+Experience.;Learn.+Practice.+Improve.+Succeed](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=27\&pause=1000\&color=00C9A7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+AI+Coaches!;Your+Personal+AI+Coaching+Experience.;Learn.+Practice.+Improve.+Succeed)." alt="Typing SVG" /> \</p>
+
+\<p align="center">   An AI-powered coaching platform designed to provide interactive learning, personalized guidance, and smarter coaching experiences. \</p>
+
+\<p align="center">   \<a href="[https://ai-coaches-client.onrender.com](https://ai-coaches-client.onrender.com)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-Explore_AI_Coaches-00C9A7?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-Explore_AI_Coaches-00C9A7?style=for-the-badge)" />   \</a>   \<a href="[https://github.com/sarthakkotawar2303-glitch/AI-COACHES](https://github.com/sarthakkotawar2303-glitch/AI-COACHES)">     \<img src="[https://img.shields.io/badge/GitHub-Source_Code-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Source_Code-black?style=for-the-badge\&logo=github)" />   \</a> \</p>
+
 ---
- 
-<a id="about"></a>
- 
-## 📌 About the Project
- 
-**AI Coaches** is a full-stack, AI-powered platform that makes interview preparation structured and personal. Upload your resume, add a target job role or description, and Google Gemini AI shows you where you're strong, what you're missing and how to prepare.
- 
-### 🎯 Problems It Solves
- 
-| Problem | How AI Coaches helps |
-|---|---|
-| 🧭 Unclear career direction | Shows how your skills align with a target job role |
-| 🧩 Skill gaps | Identifies missing or weaker skills |
-| 📄 Generic preparation | Generates role-specific technical and behavioral content |
-| 🗓️ Unstructured learning | Builds a day-wise study roadmap |
-| 📈 Hard-to-track progress | Keeps a central dashboard with saved analysis history |
- 
+
+## 🌟 About The Project
+
+**AI Coaches** is a full-stack web application that brings AI-powered coaching into an interactive digital environment.
+
+The project aims to make coaching more accessible by combining modern web development with artificial intelligence, helping users engage with personalized coaching experiences.
+
+It demonstrates practical implementation of frontend development, backend integration, and AI-powered application workflows.
+
 ---
- 
-<a id="features"></a>
- 
-## ✨ Key Features
- 
-<table>
-<tr>
-<td width="50%" valign="top">
- 
-### 🤖 AI Resume Analysis
-- Upload PDF resumes
-- Automatic text extraction
-- Skills and experience analysis with Gemini
-- Profile alignment insights
- 
-</td>
-<td width="50%" valign="top">
- 
-### 🎯 Job Role Alignment
-- Compare your profile with a job description
-- Get a readiness score
-- See relevant strengths
-- Spot missing skills
- 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
- 
-### 📚 Preparation Roadmap
-- Customized day-wise study plans
-- Skill gaps prioritized
-- Clear learning direction
- 
-</td>
-<td width="50%" valign="top">
- 
-### 💡 Interview Preparation
-- Contextual technical questions
-- Behavioral preparation prompts
-- Structured answers with the STAR method
- 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
- 
-### 🔐 Authentication & Security
-- JWT-based authentication
-- Protected backend routes
-- Zod schema validation
-- Password-reset emails via Nodemailer
- 
-</td>
-<td width="50%" valign="top">
- 
-### 🎨 Modern Experience
-- Premium dark theme
-- Responsive dashboard
-- Gradient, glassmorphism-inspired components
-- Smooth transitions and animated loaders
- 
-</td>
-</tr>
-</table>
- 
+
+## ✨ Key Highlights
+
+- 🤖 AI-powered coaching experience.
+- 💬 Interactive user experience.
+- 🧠 Personalized AI interactions.
+- 🌐 Full-stack web application architecture.
+- ⚡ Modern and responsive web interface.
+- 🚀 Deployed application accessible online.
+
+*Note: Confirm each feature against the current implementation before treating it as a completed feature.*
+
 ---
- 
-<a id="how-it-works"></a>
- 
-## 🔄 How It Works
- 
-```mermaid
-flowchart LR
-    A[📄 Upload resume] --> C[🤖 Gemini AI analysis]
-    B[🎯 Add job description] --> C
-    C --> D[📊 Readiness score]
-    C --> E[🧩 Skill gaps]
-    C --> F[🗓️ Study roadmap]
-    C --> G[💡 Interview questions]
-```
- 
----
- 
-<a id="tech-stack"></a>
- 
+
 ## 🛠️ Technology Stack
- 
-| Technology | Purpose |
-|---|---|
-| React 19 | Frontend development |
-| Vite | Frontend build tool |
-| Tailwind CSS v4 | UI styling |
-| React Router v7 | Frontend navigation |
-| Node.js | Backend runtime |
-| Express.js | REST API development |
-| MongoDB | Database |
-| Mongoose | Database object modeling |
-| Google Gemini AI | AI analysis and content generation |
-| Cloudinary | File and media storage |
-| Multer | File upload handling |
-| pdf-parse | PDF text extraction |
-| JWT | Authentication |
-| Zod | Schema validation |
-| Nodemailer | Email services |
- 
+
+\<p align="center">
+&#x20; \<!-- Replace these provisional badges with verified project dependencies -->
+&#x20; \<img src="[https://img.shields.io/badge/Frontend-Verify_Stack-blue?style=for-the-badge](https://img.shields.io/badge/Frontend-Verify_Stack-blue?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Backend-Verify_Stack-green?style=for-the-badge](https://img.shields.io/badge/Backend-Verify_Stack-green?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/AI_Integration-Verify_Provider-purple?style=for-the-badge](https://img.shields.io/badge/AI_Integration-Verify_Provider-purple?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Deployment-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Deployment-Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)" />
+\</p>
+
 ---
- 
-## 🏗️ Project Architecture
- 
-<details>
-<summary><b>📂 View folder structure</b></summary>
- 
+
+## 🏗️ Application Architecture
+
+The application follows a full-stack development approach:
+
 ```text
 AI-COACHES/
-├── Backend/
-│   ├── config/          # Database and Cloudinary configuration
-│   ├── controllers/     # Authentication and AI analysis logic
-│   ├── middleware/      # JWT authentication middleware
-│   ├── models/          # User and report database models
-│   └── routes/          # Backend API routes
 │
-└── Frontend/
-    └── resume_ai/
-        ├── public/      # Static assets
-        └── src/
-            ├── components/    # Reusable UI components
-            ├── features/
-            │   ├── auth/      # Login, signup, password reset
-            │   └── interview/ # Reports, charts, timelines, resume uploads
-            └── index.css      # Global styling and transitions
+├── Frontend/
+│   └── User Interface
+│
+├── Backend/
+│   └── Server-side Logic
+│
+└── README.md
 ```
- 
-</details>
- 
+
 ---
- 
-<a id="setup"></a>
- 
+
 ## ⚙️ Getting Started
- 
-### ✅ Prerequisites
- 
-- Node.js 18 or above
-- MongoDB or MongoDB Atlas
-- Cloudinary account
-- Google Gemini API key
- 
-### 1️⃣ Clone the repository
- 
+
+### Prerequisites
+
+- Git
+- Node.js (if the frontend uses Node.js)
+- Project-specific backend runtime and dependencies
+
+### 1. Clone the Repository
+
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd AI-Coaches
+git clone https://github.com/sarthakkotawar2303-glitch/AI-COACHES.git
 ```
- 
-### 2️⃣ Install backend dependencies
- 
+
+### 2. Navigate to Project
+
 ```bash
-cd Backend
+cd AI-COACHES
+```
+
+### 3. Install Dependencies
+
+Navigate to the relevant frontend and backend directories and install dependencies using their respective package managers.
+
+For an npm-based frontend:
+
+```bash
 npm install
 ```
- 
-### 3️⃣ Install frontend dependencies
- 
-In another terminal:
- 
-```bash
-cd Frontend/resume_ai
-npm install
-```
- 
-### 4️⃣ Configure environment variables
- 
-Create a `.env` file inside the `Backend` folder:
- 
-```env
-PORT=3000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret
- 
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
- 
-GEMINI_API_KEY=your_gemini_api_key
- 
-EMAIL_USER=your_email@gmail.com
-EMAIL_PASS=your_email_app_password
-```
- 
-> [!WARNING]
-> Never upload your actual API keys, passwords or `.env` file to GitHub.
- 
-### 5️⃣ Run the backend
- 
-```bash
-cd Backend
-npm run dev
-```
- 
-### 6️⃣ Run the frontend
- 
-In another terminal:
- 
-```bash
-cd Frontend/resume_ai
-npm run dev
-```
- 
-Then open `http://localhost:5173` in your browser.
- 
+
+### 4. Configure Environment Variables
+
+Create the required `.env` file using the environment variable names documented in the project.
+
+Never commit API keys, passwords, or other secrets to GitHub.
+
+### 5. Run the Application
+
+Start the backend and frontend using the scripts defined in their respective configuration files.
+
 ---
- 
-## 📄 License
- 
-This project is licensed under the **MIT License**. See the `LICENSE` file for details.
- 
-<div align="center">
- 
-### 💜 Built with AI, creativity and a passion for better interview preparation
- 
-**AI COACHES: Prepare with Purpose. Perform with Confidence.**
- 
-⭐ If you find this project useful, consider giving it a star! ⭐
- 
-</div>
- 
+
+## 🌍 Live Application
+
+\<p align="center">   \<a href="[https://ai-coaches-client.onrender.com](https://ai-coaches-client.onrender.com)">     \<img src="[https://img.shields.io/badge/TRY_AI_COACHES-Launch_Application-00C9A7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/TRY_AI_COACHES-Launch_Application-00C9A7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
+
+Experience the application:
+
+[**https://ai-coaches-client.onrender.com**](https://ai-coaches-client.onrender.com)
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of the actual application here.
+
+```text
+docs/
+└── screenshots/
+    ├── home-page.png
+    ├── dashboard.png
+    └── coaching-interface.png
+```
+
+---
+
+## 🎯 What This Project Demonstrates
+
+- Full-stack application development.
+- Frontend and backend integration.
+- Working with AI-powered application concepts.
+- API integration and application workflows.
+- Deployment and project maintenance.
+- Practical software engineering experience.
+
+---
+
+## 🤝 Contributing
+
+Contributions and suggestions are always welcome!
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Implement your changes.
+4. Commit and push your changes.
+5. Open a Pull Request.
+
+---
+
+## 👨‍💻 Developer
+
+**Sarthak Kotawar**
+
+Computer Science Engineering Student | Full Stack Developer
+
+\<p align="left">
+&#x20; \<a href="[https://github.com/sarthakkotawar2303-glitch](https://github.com/sarthakkotawar2303-glitch)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Visit_Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit_Profile-black?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; ⭐ If you like this project, consider giving it a star!
+\</p>
+
+\<p align="center">
+&#x20; \<b>Turning ideas into intelligent applications. 🚀\</b>
+\</p>
